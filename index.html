@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>三只松鼠 - 国民零食第一品牌</title>
+    <link rel="stylesheet" href="css/css.css">
+</head>
+
+<body>
+    <!-- 首页 -->
+    <div id="home-page">
+        <!-- 顶部导航区 -->
+        <header>
+            <div class="container header-container">
+                <img src="images/logo.png" alt="三只松鼠" class="logo">
+                <nav class="nav-menu">
+                    <a href="#" class="active">首页</a>
+                    <a href="#">坚果系列</a>
+                    <a href="#">果干系列</a>
+                    <a href="#">肉脯系列</a>
+                    <a href="#">糕点系列</a>
+                    <a href="#">新品上市</a>
+                    <a href="#">热销爆款</a>
+                </nav>
+                <div class="header-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="搜索坚果零食...">
+                        <button>搜索</button>
+                    </div>
+                    <div class="user-actions">
+                        <a href="#">登录</a>
+                        <a href="#">注册</a>
+                        <a href="#" class="cart-icon">
+                            🛒
+                            <span class="cart-count">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- 主横幅区 -->
+        <section class="banner">
+            <div class="banner-slides">
+                <div class="banner-slide" style=" background-image: url('/images/1.png');"></div>
+                <div class="banner-slide" style=" background-image: url('/images/2.png');"></div>
+                <div class="banner-slide" style=" background-image: url('/images/3.png');"></div>
+            </div>
+            <div class="banner-controls">
+                <div class="banner-indicator active"></div>
+                <div class="banner-indicator"></div>
+                <div class="banner-indicator"></div>
+            </div>
+        </section>
+
+        <!-- 主要内容区 -->
+        <div class="main-content">
+            <!-- 侧边栏/分类区 -->
+            <aside class="sidebar">
+                <div class="category-list">
+                    <h3>坚果分类</h3>
+                    <ul>
+                        <li class="category-item">坚果大礼包</li>
+                        <li class="category-item">每日坚果</li>
+                        <li class="category-item">碧根果</li>
+                        <li class="category-item">夏威夷果</li>
+                        <li class="category-item">巴旦木</li>
+                        <li class="category-item">开心果</li>
+                        <li class="category-item">腰果</li>
+                        <li class="category-item">核桃仁</li>
+                        <li class="category-item">松子</li>
+                        <li class="category-item">混合坚果</li>
+                    </ul>
+                </div>
+            </aside>
+
+            <!-- 商品展示区 -->
+            <section class="product-section">
+                <h2 class="section-title">热销坚果</h2>
+                <div class="product-grid">
+                    <!-- 商品卡片1 - 可点击进入详情页 -->
+                    <div class="card product-card" data-product-id="1">
+                        <img src="images/a1.png" alt="坚果大礼包" class="product-image">
+                        <h3 class="product-name">三只松鼠坚果大礼包 8袋装</h3>
+                        <div class="product-price">¥158</div>
+                        <div class="product-rating">★★★★★</div>
+                        <button class="btn add-to-cart-btn" data-product-id="1">加入购物车</button>
+                    </div>
+
+                    <!-- 商品卡片2 - 可点击进入详情页 -->
+                    <div class="card product-card" data-product-id="2">
+                        <img src="images/b1.png" alt="每日坚果" class="product-image">
+                        <h3 class="product-name">三只松鼠每日坚果 750g</h3>
+                        <div class="product-price">¥89</div>
+                        <div class="product-rating">★★★★☆</div>
+                        <button class="btn add-to-cart-btn" data-product-id="2">加入购物车</button>
+                    </div>
+
+                    <!-- 商品卡片3 - 可点击进入详情页 -->
+                    <div class="card product-card" data-product-id="3">
+                        <img src="images/c1.png" alt="碧根果" class="product-image">
+                        <h3 class="product-name">三只松鼠碧根果 210g*3袋</h3>
+                        <div class="product-price">¥69</div>
+                        <div class="product-rating">★★★★☆</div>
+                        <button class="btn add-to-cart-btn" data-product-id="3">加入购物车</button>
+                    </div>
+
+                    <!-- 商品卡片4 - 不可点击进入详情页 -->
+                    <div class="card product-card no-detail" data-product-id="4">
+                        <img src="images/4.png" alt="夏威夷果" class="product-image">
+                        <h3 class="product-name">三只松鼠夏威夷果 265g</h3>
+                        <div class="product-price">¥45</div>
+                        <div class="product-rating">★★★★★</div>
+                        <button class="btn add-to-cart-btn" data-product-id="4">加入购物车</button>
+                    </div>
+
+                    <!-- 商品卡片5 - 不可点击进入详情页 -->
+                    <div class="card product-card no-detail" data-product-id="5">
+                        <img src="images/5.png" alt="巴旦木" class="product-image">
+                        <h3 class="product-name">三只松鼠巴旦木 235g</h3>
+                        <div class="product-price">¥39</div>
+                        <div class="product-rating">★★★★☆</div>
+                        <button class="btn add-to-cart-btn" data-product-id="5">加入购物车</button>
+                    </div>
+
+                    <!-- 商品卡片6 - 不可点击进入详情页 -->
+                    <div class="card product-card no-detail" data-product-id="6">
+                        <img src="images/6.png" alt="开心果" class="product-image">
+                        <h3 class="product-name">三只松鼠开心果 200g</h3>
+                        <div class="product-price">¥52</div>
+                        <div class="product-rating">★★★★★</div>
+                        <button class="btn add-to-cart-btn" data-product-id="6">加入购物车</button>
+                    </div>
+
+                    <!-- 商品卡片7 - 不可点击进入详情页 -->
+                    <div class="card product-card no-detail" data-product-id="7">
+                        <img src="images/7.png" alt="腰果" class="product-image">
+                        <h3 class="product-name">三只松鼠腰果 188g</h3>
+                        <div class="product-price">¥42</div>
+                        <div class="product-rating">★★★★☆</div>
+                        <button class="btn add-to-cart-btn" data-product-id="7">加入购物车</button>
+                    </div>
+
+                    <!-- 商品卡片8 - 不可点击进入详情页 -->
+                    <div class="card product-card no-detail" data-product-id="8">
+                        <img src="images/8.png" alt="核桃仁" class="product-image">
+                        <h3 class="product-name">三只松鼠核桃仁 168g</h3>
+                        <div class="product-price">¥36</div>
+                        <div class="product-rating">★★★★★</div>
+                        <button class="btn add-to-cart-btn" data-product-id="8">加入购物车</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- 页脚区 -->
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>关于我们</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">品牌故事</a></li>
+                            <li><a href="#">企业文化</a></li>
+                            <li><a href="#">发展历程</a></li>
+                            <li><a href="#">加入我们</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>客户服务</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">帮助中心</a></li>
+                            <li><a href="#">售后服务</a></li>
+                            <li><a href="#">在线客服</a></li>
+                            <li><a href="#">投诉建议</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>商务合作</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">供应商入驻</a></li>
+                            <li><a href="#">广告投放</a></li>
+                            <li><a href="#">渠道合作</a></li>
+                            <li><a href="#">招商代理</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>关注我们</h3>
+                        <p>获取最新优惠信息</p>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">微</a>
+                            <a href="#" class="social-icon">博</a>
+                            <a href="#" class="social-icon">抖</a>
+                            <a href="#" class="social-icon">快</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>© 2025 三只松鼠股份有限公司 版权所有 | 备案号：皖ICP备12345678号</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- 商品展示页 -->
+    <div id="product-page" style="display: none;">
+        <!-- 顶部导航区（与首页相同） -->
+        <header>
+            <div class="container header-container">
+                <img src="images/logo.png" alt="三只松鼠" class="logo">
+                <nav class="nav-menu">
+                    <a class="xuan" href="#">首页</a>
+                    <a href="#">坚果系列</a>
+                    <a href="#">果干系列</a>
+                    <a href="#">肉脯系列</a>
+                    <a href="#">糕点系列</a>
+                    <a href="#">新品上市</a>
+                    <a href="#">热销爆款</a>
+                </nav>
+                <div class="header-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="搜索坚果零食...">
+                        <button>搜索</button>
+                    </div>
+                    <div class="user-actions">
+                        <a href="#">登录</a>
+                        <a href="#">注册</a>
+                        <a href="#" class="cart-icon">
+                            🛒
+                            <span class="cart-count">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- 商品详情内容 -->
+        <div class="container product-detail-page">
+            <!-- 返回按钮 -->
+            <a href="#" class="back-button" id="back-button">
+                <span>←</span> 返回首页
+            </a>
+
+            <div class="product-detail-container">
+                <!-- 商品主图区 -->
+                <div class="product-gallery">
+                    <img id="product-main-image" src="images/a1.png" alt="商品主图" class="product-main-image">
+                    <div class="product-thumbnails" id="product-thumbnails">
+                        <!-- 缩略图将通过JavaScript动态生成 -->
+                    </div>
+                </div>
+
+                <!-- 商品信息区 -->
+                <div class="product-info">
+                    <h1 id="product-title" class="product-title">三只松鼠坚果大礼包 8袋装 1488g</h1>
+                    <div class="product-price-container">
+                        <div id="current-price" class="current-price">¥158</div>
+                        <div id="original-price" class="original-price">¥198</div>
+                    </div>
+                    <div class="product-meta">
+                        <span id="product-sales">销量: 2586件</span>
+                        <span id="product-stock">库存: 充足</span>
+                        <span id="product-rating">评分: ★★★★★</span>
+                    </div>
+
+                    <!-- 规格选择器 -->
+                    <div class="sku-selector" id="sku-selector">
+                        <!-- 规格选择器将通过JavaScript动态生成 -->
+                    </div>
+
+                    <!-- 数量选择与购物车按钮 -->
+                    <div class="quantity-selector">
+                        <span>数量:</span>
+                        <div class="quantity-controls">
+                            <button class="quantity-btn">-</button>
+                            <input type="text" class="quantity-input" value="1">
+                            <button class="quantity-btn">+</button>
+                        </div>
+                    </div>
+                    <button class="btn add-to-cart-large" id="add-to-cart-btn">加入购物车</button>
+                </div>
+            </div>
+
+            <!-- 商品详情选项卡 -->
+            <div class="product-tabs">
+                <div class="tab-headers">
+                    <div class="tab-header active" data-tab="details">商品详情</div>
+                    <div class="tab-header" data-tab="specs">规格参数</div>
+                    <div class="tab-header" data-tab="reviews">用户评价</div>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-panel active" id="details">
+                        <h3>产品介绍</h3>
+                        <div id="product-description">
+                            <!-- 商品详情内容将通过JavaScript动态生成 -->
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="specs">
+                        <h3>规格参数</h3>
+                        <table style="width: 100%; border-collapse: collapse;" id="specs-table">
+                            <!-- 规格参数表格将通过JavaScript动态生成 -->
+                        </table>
+                    </div>
+                    <div class="tab-panel" id="reviews">
+                        <h3>用户评价</h3>
+                        <div id="reviews-content">
+                            <!-- 用户评价内容将通过JavaScript动态生成 -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 推荐商品区 -->
+            <div class="recommendations">
+                <h2 class="section-title">看了又看</h2>
+                <div class="recommendation-grid">
+                    <!-- 推荐商品1 -->
+                    <div class="card product-card">
+                        <img src="images/b1.png" alt="每日坚果" class="product-image">
+                        <h3 class="product-name">三只松鼠每日坚果 750g</h3>
+                        <div class="product-price">¥89</div>
+                        <div class="product-rating">★★★★☆</div>
+                        <button class="btn add-to-cart-btn">加入购物车</button>
+                    </div>
+
+                    <!-- 推荐商品2 -->
+                    <div class="card product-card">
+                        <img src="images/c1.png" alt="碧根果" class="product-image">
+                        <h3 class="product-name">三只松鼠碧根果 210g*3袋</h3>
+                        <div class="product-price">¥69</div>
+                        <div class="product-rating">★★★★☆</div>
+                        <button class="btn add-to-cart-btn">加入购物车</button>
+                    </div>
+
+                    <!-- 推荐商品3 -->
+                    <div class="card product-card">
+                        <img src="images/4.png" alt="夏威夷果" class="product-image">
+                        <h3 class="product-name">三只松鼠夏威夷果 265g</h3>
+                        <div class="product-price">¥45</div>
+                        <div class="product-rating">★★★★★</div>
+                        <button class="btn add-to-cart-btn">加入购物车</button>
+                    </div>
+
+                    <!-- 推荐商品4 -->
+                    <div class="card product-card">
+                        <img src="images/5.png" alt="巴旦木" class="product-image">
+                        <h3 class="product-name">三只松鼠巴旦木 235g</h3>
+                        <div class="product-price">¥39</div>
+                        <div class="product-rating">★★★★☆</div>
+                        <button class="btn add-to-cart-btn">加入购物车</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 页脚区（与首页相同） -->
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>关于我们</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">品牌故事</a></li>
+                            <li><a href="#">企业文化</a></li>
+                            <li><a href="#">发展历程</a></li>
+                            <li><a href="#">加入我们</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>客户服务</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">帮助中心</a></li>
+                            <li><a href="#">售后服务</a></li>
+                            <li><a href="#">在线客服</a></li>
+                            <li><a href="#">投诉建议</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>商务合作</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">供应商入驻</a></li>
+                            <li><a href="#">广告投放</a></li>
+                            <li><a href="#">渠道合作</a></li>
+                            <li><a href="#">招商代理</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>关注我们</h3>
+                        <p>获取最新优惠信息</p>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">微</a>
+                            <a href="#" class="social-icon">博</a>
+                            <a href="#" class="social-icon">抖</a>
+                            <a href="#" class="social-icon">快</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>© 2025 三只松鼠股份有限公司 版权所有 | 备案号：皖ICP备12345678号</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/js.js"></script>
+</body>
+
+</html>
